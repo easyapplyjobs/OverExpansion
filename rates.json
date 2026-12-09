@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T19:59:15.326835+00:00",
+  "scraped_at": "2026-12-09T23:01:48.628724+00:00",
   "national_averages": {
     "savings_national_avg": 0.38,
     "mma_national_avg": 0.55,
@@ -17,13 +17,13 @@
       "savings": 3.1
     },
     "Barclays US": {
-      "savings": 3.65
+      "savings": 5.0
     },
     "LendingClub Bank": {
       "savings": 4.2
     },
     "Vio Bank": {
-      "savings": 4.06
+      "savings": 4.25
     }
   },
   "errors": [
